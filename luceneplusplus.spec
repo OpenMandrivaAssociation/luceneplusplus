@@ -30,7 +30,8 @@ Patch4:        https://patch-diff.githubusercontent.com/raw/luceneplusplus/Lucen
 BuildRequires:	cmake
 BuildRequires:	make
 BuildRequires:	boost-devel
-BuildRequires:  lzma-devel
+# Boost.Iostreams 1.93 links -llzma. lzma-devel is liblzmadec, not liblzma.
+BuildRequires:  pkgconfig(liblzma)
 BuildRequires:  pkgconfig(zlib)
 BuildRequires:  pkgconfig(icu-uc)
 BuildRequires:  pkgconfig(libzstd)
